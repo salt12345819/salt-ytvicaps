@@ -6,6 +6,6 @@ Install it with:
 ```
 pip install opencv-python
 ```
-#Downloading
+# Downloading
 This was AI-generated and hasn't been tested.
 Use at your own risk.
